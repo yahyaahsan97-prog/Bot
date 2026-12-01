@@ -1,0 +1,2 @@
+# Bot
+Privacy and terms
